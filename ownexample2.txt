@@ -1,0 +1,13 @@
+5
+##start
+A 0 0
+B 1 0
+C 1 1
+D 2 1
+##end
+E 2 0
+A-B
+B-C
+B-D
+C-E
+D-E
